@@ -1,0 +1,131 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: blanchedalmond !important;
+}
+.container{
+    flex:1;
+}
+.navbar{
+    height: 5rem;
+    background-color:rgb(125, 165, 190) ;
+}
+.form-control{
+    width: 25rem !important;
+    border-radius: 1rem !important;
+}
+.btn-search{
+    width: 8rem !important;
+    border-radius: 2rem !important;
+}
+
+.fa-mattermost{
+    color: #fe424d;
+    font-size: 2rem;
+};
+.nav{
+    background-color:white;
+}
+.nav-link{
+    color: #222222 !important;
+}
+.f-info-link,
+.f-info-social,
+.f-info-brand{
+     width: 100%;
+     vertical-align: middle;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+.f-info-social i{
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color:rgb(180, 184, 182) ;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+.f-info-link a{
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-link a:hover{
+    text-decoration: underline;
+}
+.card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    height: 12rem !important;
+    object-fit: cover !important;
+}
+.card-body{
+    padding: 0;
+}
+.card-text{
+    font-weight: 400;
+}
+.listing-link{
+    text-decoration: none;
+}
+.card-img-overlay{
+    opacity: 0.5;
+}
+.card-img-overlay:hover{
+    opacity: 0.3;
+    background-color: white;
+}
+.btn{
+    background-color: #fe424d !important;
+    color: white !important;
+    border:none !important;
+}
+.btn-search i {
+    margin-right: 0.5rem;
+}
+.show-img{
+    height: 30vh;
+}
+.btns{
+    display: flex;
+}
+.btn1{
+    background-color: #fe424d !important;
+    color: white !important;
+    border:none !important;
+    border-radius: 0.5rem;
+    min-width: 3cm;
+    height: 1cm;
+    text-decoration: none;
+    text-align: center;
+    padding: 0.2cm;
+}
+.btn2{
+    background-color: black !important;
+    color: white !important;
+    border:none !important;
+    border-radius: 0.5rem;
+    min-width: 3cm;
+    height: 1cm;
+}
+.btn2:hover{
+    background-color: rgb(48, 47, 47) !important;
+    color: white !important;
+    border:none !important;
+}
+.card-1{
+    border: 1px rgba(0, 0, 0, 0.137) solid;
+    width: 80%;
+    border-radius: 1rem;
+    padding-top: 0.5em;
+};

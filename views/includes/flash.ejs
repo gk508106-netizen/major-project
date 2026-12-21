@@ -1,0 +1,35 @@
+<style>
+    .alert {
+    position: relative;
+    padding-right: 45px;
+}
+
+.alert-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.alert-close:hover {
+    opacity: 0.6;
+}
+</style>
+ <% if (success && success.length ) { %>
+    <div class="alert alert-success alert-dismissible fade show col-6 offset-3" role="alert">
+        <%= success %>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close">&times;</button>
+    </div>
+<% } %>
+<% if (error && error.length ) { %>
+    <div class="alert alert-danger alert-dismissible fade show col-6 offset-3" role="alert">
+        <%= error %>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
