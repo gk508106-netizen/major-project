@@ -9,8 +9,8 @@
        
         .filter {
             text-align: center;
-            margin-right: 2rem;
-            margin-top: 1rem;
+            margin-right: 6rem !important;
+            margin-top: 1rem !important;
             opacity: 0.7;
         }
        
@@ -29,6 +29,7 @@
             height: 3.5rem;
             padding: 1rem;
             margin-left: 11rem;
+            margin-top: 1rem !important;
             display: flex;
             align-items: center;
         }
@@ -74,22 +75,21 @@
        </div>
      </div>
    </div>
-   <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-1 mt-3">
-
-   <% for(let listing of allListings){%>
-    <a href="/listings/<%= listing._id %>" class="listing-link" style="width: 17rem;">
-    <div class="card">
-   <img src="<%= listing.image.url %>" class="card-img-top"   alt="listing_img" style="height: 20rem;"/>
-   <div class="card-img-overlay">alm</div>
-   <div class="card-body">
-    <p class="card-text">
-        <b><%=listing.title %><br></b>
-        &#8377;<%= listing.price.toLocaleString("en-IN") %> / night<i class="tax-info"> &nbsp; +18% GST</i></p>
-  </div>
-</div>
-</a>
-<% } %>
-</div>
+   <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+      <% for(let listing of allListings){%>
+       <a href="/listings/<%=listing._id %>" class="show-card">
+        <div class="card">
+           <img src="<%= listing.image.url %>" class="card-img-top"   alt="listing_img" style="height: 20rem;"/> 
+           <div class="card-img-overlay">alm</div>
+           <div class="card-body">
+                   <p class="card-text">
+                   <b><%=listing.title %><br></b>
+                   &#8377;<%= listing.price.toLocaleString("en-IN") %> / night<i class="tax-info"> &nbsp; +18% GST</i></p>
+            </div>
+        </div>
+        </a>
+       <% } %> 
+   </div>
 </body>
 
 <script>
